@@ -3609,8 +3609,8 @@ function setupMusicPlayer() {
     activePlaylist = new Playlist();
     const defaultSongs = [
         ["How Long", "Ace", "https://i.imgur.com/XPVz1RR_d.png?maxwidth=520&shape=thumb&fidelity=high", "https://www.youtube.com/watch?v=Vo_GMMLULXw"],
-        ["Warren Harding", "Al Stewart", "https://i.imgur.com/PSZ8TvL.png", "https://www.youtube.com/watch?v=HMCTORbBXXQ&list=PLaDDw56FQIi0DILi10BqOXXFVPgm27MQ5&index=7"],
-        ["Play That Funky Music", "Wild Cherry", "https://i.imgur.com/9pNBlro.png", "https://www.youtube.com/watch?v=JTvlujbJ5vg"]
+        ["Warren Harding", "Al Stewart", "https://i.imgur.com/MPQzLhV.jpg", "https://www.youtube.com/watch?v=HMCTORbBXXQ&list=PLaDDw56FQIi0DILi10BqOXXFVPgm27MQ5&index=7"],
+        ["Let 'em In", "Paul McCartney & Wings", "https://i.imgur.com/81Rpf5G.png", "https://www.youtube.com/watch?v=rXdIyS85emM&list=PLrxyuHxM6-YzsicAI4adDtVvxo2a3tj8s"]
     ];
 
     defaultSongs.forEach(data => {
@@ -8192,4 +8192,7 @@ async function loadAndDrawCountyMap(mode) {
     if (statusNode) statusNode.innerHTML = "<span style='color:red'>Error processing map data. Check console.</span>";
   }
 }
+if(e.candidate_id == 93) {
+      campaignTrail_temp.election_json[0].fields.advisor_url = "https://i.imgur.com/D9o3fJj.png"
+		}
 //#endcode
